@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "lastRunAt": "2026-12-09T01:46:48.068Z",
-  "writtenAt": "2026-12-09T01:46:48.068Z",
+  "lastRunAt": "2026-12-09T13:44:37.734Z",
+  "writtenAt": "2026-12-09T13:44:37.734Z",
   "system": {
     "state": "ok",
     "message": "Toutes les sources répondent."
@@ -87,21 +87,21 @@
       "sourceId": "pcgamesn",
       "type": "html",
       "trust": "medium",
-      "lastCheck": "2026-12-09T01:46:48.068Z",
+      "lastCheck": "2026-12-09T13:44:37.734Z",
       "ok": true,
-      "lastOk": "2026-12-09T01:46:48.068Z",
+      "lastOk": "2026-12-09T13:44:37.734Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "warning": "aucun code détecté sur cette source (page de 184 Ko, titre « Anime Vanguards codes (December 2026) ») : mise en page non reconnue, page protégée ou chargée par JavaScript"
+      "warning": "aucun code détecté sur cette source (page de 183 Ko, titre « Anime Vanguards codes (December 2026) ») : mise en page non reconnue, page protégée ou chargée par JavaScript"
     },
     "anime-vanguards/thespike": {
       "gameId": "anime-vanguards",
       "sourceId": "thespike",
       "type": "html",
       "trust": "medium",
-      "lastCheck": "2026-12-09T01:46:48.068Z",
+      "lastCheck": "2026-12-09T13:44:37.734Z",
       "ok": true,
-      "lastOk": "2026-12-09T01:46:48.068Z",
+      "lastOk": "2026-12-09T13:44:37.734Z",
       "consecutiveFailures": 0,
       "lastError": null,
       "suspect": false,
