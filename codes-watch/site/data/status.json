@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "lastRunAt": "2026-12-19T02:33:45.804Z",
-  "writtenAt": "2026-12-19T02:33:45.804Z",
+  "lastRunAt": "2026-12-19T08:30:45.005Z",
+  "writtenAt": "2026-12-19T08:30:45.005Z",
   "system": {
     "state": "ok",
     "message": "Toutes les sources répondent."
@@ -87,9 +87,9 @@
       "sourceId": "pcgamesn",
       "type": "html",
       "trust": "medium",
-      "lastCheck": "2026-12-19T02:33:45.804Z",
+      "lastCheck": "2026-12-19T08:30:45.005Z",
       "ok": true,
-      "lastOk": "2026-12-19T02:33:45.804Z",
+      "lastOk": "2026-12-19T08:30:45.005Z",
       "consecutiveFailures": 0,
       "lastError": null,
       "warning": "aucun code détecté sur cette source (page de 184 Ko, titre « Anime Vanguards codes (December 2026) ») : mise en page non reconnue, page protégée ou chargée par JavaScript"
@@ -99,9 +99,9 @@
       "sourceId": "thespike",
       "type": "html",
       "trust": "medium",
-      "lastCheck": "2026-12-19T02:33:45.804Z",
+      "lastCheck": "2026-12-19T08:30:45.005Z",
       "ok": true,
-      "lastOk": "2026-12-19T02:33:45.804Z",
+      "lastOk": "2026-12-19T08:30:45.005Z",
       "consecutiveFailures": 0,
       "lastError": null,
       "suspect": false,
